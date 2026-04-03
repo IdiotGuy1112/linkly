@@ -5,7 +5,7 @@ Modern frontend for Linkly, built with React + Vite.
 ## Preview
 
 ### Auth Page
-![Auth Page](./docs/images/auth-page.png)
+![Auth Page](./docs/images/auth.png)
 
 ### Dashboard
 ![Dashboard](./docs/images/dashboard.png)
